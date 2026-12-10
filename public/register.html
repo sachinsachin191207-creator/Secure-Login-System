@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Create account — SecureAuth</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <section class="brand-panel">
+      <div class="brand"><span class="brand-mark">S</span> SecureAuth</div>
+      <div class="brand-copy">
+        <p class="eyebrow">START WITH CONFIDENCE</p>
+        <h1>Your account. <span>Your control.</span></h1>
+        <p class="muted">Create an account with password hashing, server-side validation, and protected sessions.</p>
+      </div>
+      <div class="security-note"><span class="pulse"></span> Passwords are never stored as plain text</div>
+    </section>
+    <section class="form-panel">
+      <div class="mobile-brand brand"><span class="brand-mark">S</span> SecureAuth</div>
+      <div class="form-card">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Create your account</h2>
+        <p class="muted">It only takes a moment.</p>
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+        <form id="register-form">
+          <label for="name">Full name</label>
+          <input id="name" name="name" autocomplete="name" placeholder="Your name" minlength="2" maxlength="60" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 10 characters" minlength="10" maxlength="72" required>
+          <p class="hint block-hint">Use at least 10 characters. A longer, unique passphrase is even better.</p>
+          <button class="primary" type="submit">Create account <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="switch">Already registered? <a href="/">Sign in</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
