@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Dashboard — SecureAuth</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span> SecureAuth</div>
+    <button id="logout-button" class="secondary">Sign out</button>
+  </header>
+  <main class="dashboard">
+    <p class="eyebrow">PRIVATE AREA</p>
+    <h1>Welcome, <span id="user-name">there</span>.</h1>
+    <p class="muted">You are signed in to your protected dashboard.</p>
+    <div class="dashboard-card">
+      <div class="status-icon">✓</div>
+      <div><h2>Session active</h2><p class="muted">Your account is authenticated using a server-managed session cookie.</p></div>
+    </div>
+    <p class="fine-print">Demo note: this page demonstrates authentication flow, not a production identity provider.</p>
+  </main>
+  <div id="message" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
