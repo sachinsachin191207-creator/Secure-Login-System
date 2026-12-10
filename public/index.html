@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>SecureAuth — Sign in</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <section class="brand-panel">
+      <div class="brand"><span class="brand-mark">S</span> SecureAuth</div>
+      <div class="brand-copy">
+        <p class="eyebrow">YOUR SPACE. YOUR SECURITY.</p>
+        <h1>Security that feels <span>simple.</span></h1>
+        <p class="muted">A clean, secure way to access your account. Your credentials are protected with modern authentication practices.</p>
+      </div>
+      <div class="security-note"><span class="pulse"></span> Protected session · Encrypted password storage</div>
+    </section>
+    <section class="form-panel">
+      <div class="mobile-brand brand"><span class="brand-mark">S</span> SecureAuth</div>
+      <div class="form-card">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Sign in to your account</h2>
+        <p class="muted">Enter your details to continue.</p>
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+        <form id="login-form">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+          <div class="label-row"><label for="password">Password</label><span class="hint">At least 10 characters</span></div>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          <button class="primary" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="switch">New here? <a href="/register.html">Create an account</a></p>
+        <p class="fine-print">By continuing, you agree to use this demo responsibly.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
